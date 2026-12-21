@@ -3,7 +3,7 @@ module Meme_Api
 go 1.26.10
 
 require (
-	github.com/getsentry/sentry-go v0.50.0
+	github.com/getsentry/sentry-go v0.50.1
 	github.com/gin-contrib/cors v1.7.11
 	github.com/gin-gonic/gin v1.12.0
 	github.com/redis/go-redis/v9 v9.24.1
